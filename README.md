@@ -2,7 +2,8 @@
 
 Drop in a Gorgias ticket export and see how many tickets your AI agent closed on its own, how many it handed back to
 your team, and how many of its closes were post-purchase exceptions (damaged, missing or wrong items, order changes,
-return exceptions) that need an action outside the helpdesk.
+return exceptions) that need an action outside the helpdesk. Made by [Closewell](https://closewellhq.com/), AI support
+audits for Shopify brands.
 
 ![Result for a synthetic export of 3,000 tickets](docs/screenshot.png)
 

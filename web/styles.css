@@ -150,7 +150,6 @@ svg { display: block; }
 .cta-buttons { display: flex; flex-wrap: wrap; gap: 12px; }
 .cta .btn-ghost { color: var(--paper); border-color: rgba(245, 246, 242, 0.4); }
 .cta .btn-ghost:hover { border-color: var(--paper); }
-.free-review { color: #A9E6C9; font-weight: 600; }
 
 .btn {
   display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 14px 22px;
@@ -188,7 +187,6 @@ svg { display: block; }
   .result { margin: 0; padding: 0; border: 0; }
   .wrap { padding: 0; max-width: none; }
   .cta { background: #fff; color: var(--ink); border: 1px solid var(--line-strong); }
-  .free-review { color: var(--green-text); }
   .counted:not([open]) { display: none; }
   .box, .cats tr { break-inside: avoid; }
   .site-footer { margin-top: 8mm; padding: 4mm 0 0; }
